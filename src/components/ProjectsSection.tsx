@@ -27,8 +27,8 @@ const projects: Project[] = [
     tags: ['Amazon Bedrock', 'RAG', 'LLM', 'Vector Database', 'Knowledge Base', 'Chatbot', 'AI', 'Serverless'],
     github: 'https://github.com/iamamrizejk/AWS/tree/414c4135c60b53d69d9b90ebf04a5253dbe3eb35/Setup%20a%20RAG%20Chatbot%20in%20AWS%20Bedrock',
     linkedin: 'https://www.linkedin.com/posts/amrize-jk_aws-amazonbedrock-chatbot-activity-7299991993617719299-7cws?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '🛒',
-    images: ['🛒', '📦', '💳', '📊']
+    thumbnail: "src/assets/ragbot.jpeg",
+    images: ["src/assets/ragbot.jpeg","src/assets/ragbot.jpeg","src/assets/ragbot.jpeg"] 
   },
   {
     title: 'AWS Pizza - Chatbot',
@@ -36,8 +36,8 @@ const projects: Project[] = [
     tags: ['Amazon Lex', 'AWS Lambda', 'AWS S3', 'JavaScript', 'Chatbot', 'Serverless', 'AI'],
     github: 'https://github.com/iamamrizejk/AWS/tree/main/AWS%20Pizza%20-%20Chatbot',
     linkedin: 'https://www.linkedin.com/posts/amrize-jk_aws-chatbot-ai-activity-7309144318588395520-sXfi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '📊',
-    images: ['📊', '📈', '🤖', '📉']
+    thumbnail: "src/assets/ragbot.jpeg",
+    images: ["src/assets/ragbot.jpeg","src/assets/ragbot.jpeg","src/assets/ragbot.jpeg"] 
   },
   {
     title: 'Multi-Cloud Data Transfer',
@@ -45,8 +45,8 @@ const projects: Project[] = [
     tags: ['AWS S3', 'Google Cloud Storage', 'Multi-Cloud', 'IAM', 'Cloud Storage Transfer', 'Automation'],
     github: 'https://github.com/iamamrizejk/AWS/tree/main/Multi%20Cloud%20Data%20Transfer%20with%20AWS%20and%20GCP',
     linkedin: 'https://www.linkedin.com/posts/amrize-jk_aws-googlecloud-multicloud-activity-7318453158626611202-0a2R?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '📱',
-    images: ['📱', '💬', '📅', '📸']
+    thumbnail: "src/assets/ragbot.jpeg",
+    images: ["src/assets/ragbot.jpeg","src/assets/ragbot.jpeg","src/assets/ragbot.jpeg"] 
   },
   {
     title: 'Database Series',
@@ -54,8 +54,8 @@ const projects: Project[] = [
     tags: ['Amazon Aurora', 'DynamoDB', 'AWS RDS', 'EC2', 'SQL', 'NoSQL', 'Database Management', 'Cloud Databases'],
     github: 'https://github.com/iamamrizejk/AWS/tree/main/Database%20Series',
     linkedin: 'https://www.linkedin.com/posts/amrize-jk_aws-amazonrds-mysqlworkbench-activity-7277636711000485889-xm_T?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '✅',
-    images: ['✅', '📋', '👥', '⚡']
+    thumbnail: "src/assets/ragbot.jpeg",
+    images: ["src/assets/ragbot.jpeg","src/assets/ragbot.jpeg","src/assets/ragbot.jpeg"] 
   },
   {
     title: 'Networking Series',
@@ -63,8 +63,8 @@ const projects: Project[] = [
     tags: ['Amazon VPC', 'Subnets', 'Security Groups', 'VPC Peering', 'VPC Endpoints', 'AWS Cloud Networking'],
     github: 'https://github.com/iamamrizejk/AWS/tree/main/Networking%20Series',
     linkedin: 'https://www.linkedin.com/posts/amrize-jk_aws-cloudcomputing-networking-activity-7258513158577754116-yRZR?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '☁️',
-    images: ['☁️', '📡', '⚙️', '🔔']
+    thumbnail: "src/assets/ragbot.jpeg",
+    images: ["src/assets/ragbot.jpeg","src/assets/ragbot.jpeg","src/assets/ragbot.jpeg"] 
   },
   {
     title: 'DevOps Series',
@@ -72,8 +72,8 @@ const projects: Project[] = [
     tags: ['AWS CodePipeline', 'CodeBuild', 'CodeDeploy', 'CodeArtifact', 'CloudFormation', 'CI/CD', 'DevOps', 'Automation'],
     github: 'https://github.com/iamamrizejk/AWS/tree/main/DevOps%20Series',
     linkedin: 'https://www.linkedin.com/posts/amrize-jk_aws-devops-cloudcomputing-activity-7354446576276131840-no56?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '📚',
-    images: ['📚', '🎓', '📹', '🏆']
+    thumbnail: "src/assets/ragbot.jpeg",
+    images: ["src/assets/ragbot.jpeg","src/assets/ragbot.jpeg","src/assets/ragbot.jpeg"] 
   }
 ];
 
@@ -113,17 +113,21 @@ export const ProjectsSection = () => {
           {selectedProject && (
             <div className="space-y-6">
               {/* Image Carousel */}
-              <div className="relative aspect-video bg-gradient-accent rounded-xl overflow-hidden">
+              <div className="relative aspect-video bg-black/5 rounded-xl overflow-hidden">
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={currentImageIndex}
-                    initial={{ opacity: 0, x: 100 }}
+                    initial={{ opacity: 0, x: 20 }}
                     animate={{ opacity: 1, x: 0 }}
-                    exit={{ opacity: 0, x: -100 }}
+                    exit={{ opacity: 0, x: -20 }}
                     transition={{ duration: 0.3 }}
-                    className="absolute inset-0 flex items-center justify-center text-9xl"
-                  >
-                    {selectedProject.images[currentImageIndex]}
+                    className="absolute inset-0"
+                  > {/* image mode added */}
+                    <img 
+                      src={selectedProject.images[currentImageIndex]} 
+                      alt={`${selectedProject.title} screenshot`}
+                      className="w-full h-full object-contain" // 'object-contain' prevents cropping in the modal
+                    />
                   </motion.div>
                 </AnimatePresence>
                 
@@ -253,9 +257,13 @@ export const ProjectsSection = () => {
                     transition={{ duration: 0.2 }}
                     className="h-full flex flex-col"
                   >
-                    {/* Project Thumbnail */}
-                    <div className="relative aspect-video bg-gradient-accent rounded-t-xl flex items-center justify-center text-7xl overflow-hidden">
-                      <span className="relative z-10">{project.thumbnail}</span>
+                    {/* Project Thumbnail */} {/* image mode added */}
+                    <div className="relative aspect-video bg-muted rounded-t-xl overflow-hidden">
+                      <img 
+                        src={project.thumbnail} 
+                        alt={project.title}
+                        className="object-cover w-full h-full group-hover:scale-110 transition-transform duration-500"
+                      />
                     </div>
 
                     {/* Project Title */}

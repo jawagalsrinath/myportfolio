@@ -15,84 +15,84 @@ const skills: Skill[] = [
     category: 'Cloud',
     level: 88,
     description: 'Amazon Web Services - EC2, S3, Lambda, RDS, and cloud infrastructure management for scalable applications.',
-    icon: '☁️'
+    icon: "src/assets/aws_logo.png"
   },
   {
     name: 'GCP',
     category: 'Cloud',
     level: 85,
     description: 'Google Cloud Platform - Compute Engine, Cloud Storage, BigQuery for data-driven applications.',
-    icon: '🌐'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Azure',
     category: 'Cloud',
     level: 82,
     description: 'Microsoft Azure - Virtual Machines, App Services, Azure DevOps for enterprise cloud solutions.',
-    icon: '⚡'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Jira',
     category: 'Tools',
     level: 90,
     description: 'Project management, agile workflows, sprint planning, and issue tracking for team collaboration.',
-    icon: '📋'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Git & GitHub',
     category: 'Tools',
     level: 92,
     description: 'Version control, branching strategies, pull requests, and collaborative development workflows.',
-    icon: '🔀'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'SQL',
     category: 'Database',
     level: 87,
     description: 'Relational database design, complex queries, optimization, and data modeling with MySQL, PostgreSQL.',
-    icon: '🗄️'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Jenkins',
     category: 'DevOps',
     level: 84,
     description: 'Continuous integration and deployment, automated testing pipelines, and build automation.',
-    icon: '🔧'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Selenium',
     category: 'Testing',
     level: 86,
     description: 'Automated browser testing, test script development, and quality assurance frameworks.',
-    icon: '🧪'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Postman',
     category: 'Tools',
     level: 89,
     description: 'API testing, development, documentation, and automated testing for RESTful services.',
-    icon: '📮'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Python',
     category: 'Language',
     level: 90,
     description: 'Versatile programming for automation, data analysis, scripting, and backend development.',
-    icon: '🐍'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'Java',
     category: 'Language',
     level: 88,
     description: 'Object-oriented programming, enterprise applications, Spring framework, and robust backend systems.',
-    icon: '☕'
+    icon: "src/assets/ragbot.jpeg"
   },
   {
     name: 'JavaScript',
     category: 'Language',
     level: 93,
     description: 'Modern ES6+, async programming, frameworks like React, Node.js for full-stack development.',
-    icon: '📜'
+    icon: "src/assets/ragbot.jpeg"
   }
 ];
 
@@ -141,7 +141,14 @@ export const SkillsSection = () => {
                 />
 
                 <div className="relative z-10">
-                  <div className="text-4xl mb-4">{skill.icon}</div>
+                {/* image mode added */}
+                 <div className="w-16 h-16 mb-4 flex items-center justify-center rounded-xl bg-secondary/50 p-3 hover:bg-secondary transition-colors">
+                    <img 
+                      src={skill.icon} 
+                      alt={skill.name} 
+                      className="max-w-full max-h-full object-contain" 
+                    />
+                  </div>
                   
                   <h3 className="text-2xl font-heading font-bold mb-2">{skill.name}</h3>
                   

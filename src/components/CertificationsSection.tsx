@@ -23,8 +23,8 @@ const certifications: Certification[] = [
     description: 'Developed strong skills in architecting secure, scalable, and resilient solutions on AWS. Gained hands-on experience across compute, storage, databases, networking, and cost optimization.',
     skills: ['AWS','Serverless','DevOps','Security','Storage','Database','Compute','Resiliency','Networking','Cloud Architecture', 'Cost Optimization'],
     linkedinUrl: 'https://www.linkedin.com/posts/amrize-jk_aws-amazonwebservices-solutionsarchitect-activity-7336689579543953410-a2w1?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '☁️',
-    certificateImage: '📜'
+    thumbnail: "src/assets/ragbot.jpeg",
+    certificateImage: "src/assets/ragbot.jpeg"
   },
   {
     title: 'AWS Certified Cloud Practitioner - Foundational',
@@ -33,8 +33,8 @@ const certifications: Certification[] = [
     description: 'Built a solid foundation in AWS cloud concepts, global infrastructure, and core service categories. Gained practical understanding of services, frameworks, and cloud operations.',
     skills: ['AWS Services', 'AWS Well-Architected Framework', 'AWS Cloud Adoption Framework', 'AWS global infrastructure', 'AWS shared responsibility model', 'AWS Management and governance'],
     linkedinUrl: 'https://www.linkedin.com/posts/amrize-jk_aws-certified-cloud-practitioner-was-issued-activity-7281287636600680448-BasO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '🎨',
-    certificateImage: '📜'
+    thumbnail: "src/assets/ragbot.jpeg",
+    certificateImage: "src/assets/ragbot.jpeg"
   },
   {
     title: 'OCI 2025 Certified AI Foundations - Associate',
@@ -43,8 +43,8 @@ const certifications: Certification[] = [
     description: 'Built a solid foundation in Oracle Cloud’s AI concepts, models, and core GenAI services. Developed skills in applying AI for insights, automation, and cloud-based solutions.',
     skills: ['Oracle Cloud Infrastructure','OCI AI Services','Artificial Intelligence', 'Machine Learning', 'Deep Learning', 'Generative AI', 'Large Language Models'],
     linkedinUrl: 'https://www.linkedin.com/posts/amrize-jk_oraclecertified-oraclecloudinfrastructure-activity-7360969566564335619-iksZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '⚛️',
-    certificateImage: '📜'
+    thumbnail: "src/assets/ragbot.jpeg",
+    certificateImage: "src/assets/ragbot.jpeg"
   },
   {
     title: 'Networking Essentials - Fundamentals',
@@ -53,8 +53,8 @@ const certifications: Certification[] = [
     description: 'Learned core networking fundamentals such as IP addressing, routing, and switching. Gained hands-on skills in configuring, securing, and troubleshooting basic network setups.',
     skills: ['Network Fundamentals', 'IP Addressing & Subnetting', 'Routing & Switching Basics', 'Network Security Essentials', 'LAN/WAN Concepts', 'OSI & TCP/IP Models'],
     linkedinUrl: 'https://www.linkedin.com/posts/amrize-jk_cisco-activity-7213790693515829248-cTOT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD9NX9sBgEKJ8FSjbMFRPfrYnoObeM8AAo8',
-    thumbnail: '🍃',
-    certificateImage: '📜'
+    thumbnail: "src/assets/ragbot.jpeg",
+    certificateImage: "src/assets/ragbot.jpeg"
   }
 ];
 
@@ -102,7 +102,12 @@ export const CertificationsSection = () => {
                       <Award className="w-12 h-12 text-white" />
                     </div>
                   </motion.div>
-                  <span className="relative z-10">{cert.thumbnail}</span>
+                  {/* image mode added */}
+                  <img 
+                        src={cert.thumbnail} 
+                        alt={cert.title}
+                        className="object-cover w-full h-full group-hover:scale-110 transition-transform duration-500"
+                      />
                 </div>
 
                 {/* Content */}
@@ -149,9 +154,13 @@ export const CertificationsSection = () => {
 
             {selectedCert && (
               <div className="space-y-6">
-                {/* Certificate Image */}
+                {/* Certificate Image */} {/* image mode added */}
                 <div className="w-full aspect-video bg-gradient-accent rounded-xl flex items-center justify-center text-9xl">
-                  {selectedCert.certificateImage}
+                  <img 
+                        src={selectedCert.certificateImage}
+                        alt={selectedCert.title}
+                        className="object-cover w-full h-full group-hover:scale-110 transition-transform duration-500"
+                      />
                 </div>
 
                 {/* Details */}
